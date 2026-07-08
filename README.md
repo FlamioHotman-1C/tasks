@@ -5,7 +5,7 @@
 [Техническое задание и реализация](https://drive.google.com/file/d/1yei4swtek1WyxoVCymyRNerNs5Kn_cZB/view?usp=drive_link)
 [База.dt](https://drive.google.com/file/d/1xcnSAkKogasSEazPouRPvRhs5rNpurAn/view?usp=drive_link)
 
-**Тестовое задание 2:** создать систему для учёта поступающих на склад товаров, их реализации в разрезе контрагентов/договоров и построение отчётов для фиксации остаток, прибыли и рентабельности.
+**Тестовое задание 2:** создать систему для учёта поступающих на склад товаров, их реализации в разрезе контрагентов/договоров, и построение отчётов для фиксации остаток, прибыли и рентабельности.
 [Техническое задание и реализация](https://drive.google.com/file/d/13PwCDkkBurmOi9cSFXY5SLGoMbh09Sis/view?usp=drive_link)
 [База.dt](https://drive.google.com/file/d/1kyekPfzH3KN5H_DwdgEO9ydTQhsK4-QC/view?usp=drive_link)
 
